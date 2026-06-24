@@ -2,7 +2,7 @@
 
 An aspiring Software Engineer and Information Science student at Siddaganga Institute of Technology (SIT). I love building scalable applications, solving algorithmic challenges, and bridging the gap between industry and academia.
 
-🌐 **Connect with me on [LinkedIn](www.linkedin.com/in/nithishk-sit)**
+🌐 **Connect with me on [LinkedIn](https://www.linkedin.com/in/nithishk-sit/)**
 
 ---
 
@@ -18,5 +18,5 @@ An aspiring Software Engineer and Information Science student at Siddaganga Inst
 - **DevOps & Tools:** Docker, Git, GitHub
 
 ### 📈 Find Me Around the Web
-- 🔗 **Professional Profile:** [LinkedIn](www.linkedin.com/in/nithishk-sit)
+- 🔗 **Professional Profile:** [LinkedIn](https://www.linkedin.com/in/nithishk-sit/)
 - 💡 **Coding Challenges:** [LeetCode](https://leetcode.com/u/Nithish_official/)
