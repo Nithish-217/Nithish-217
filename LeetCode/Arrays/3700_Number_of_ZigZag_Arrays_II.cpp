@@ -1,3 +1,21 @@
+/*
+Problem: 3700. Number of ZigZag Arrays II
+Difficulty: Hard
+
+Approach:
+- Model each state as (last value, last comparison direction).
+- Build a transition matrix between states.
+- Use Matrix Exponentiation to compute transitions efficiently.
+- Multiply the resulting matrix with the base state vector.
+- Sum all valid ending states.
+
+Time Complexity: O((2m)^3 * log n)
+Space Complexity: O((2m)^2)
+
+Author: Nithish K
+*/
+
+class Solution {
 class Solution {
 public:
     static const long long MOD = 1000000007;
